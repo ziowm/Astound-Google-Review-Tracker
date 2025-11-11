@@ -1,5 +1,7 @@
 # Astound Google Review Tracker
 
+> **Note**: This is a demonstration copy of the original project with API keys removed for security. The production version with live data is deployed on Google Cloud Platform and Netlify for Astound Broadband and can be accessed at [moizgoogle.netlify.app](https://moizgoogle.netlify.app).
+
 A real-time analytics dashboard for tracking and analyzing Google Reviews across multiple Astound Broadband retail locations. The platform aggregates review data from the Yext API and provides comprehensive regional performance metrics with competitor benchmarking.
 
 ## Overview
